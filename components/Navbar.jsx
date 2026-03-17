@@ -25,7 +25,7 @@ export default function Navbar() {
                     <div className="flex gap-[40px] items-center text-black">
 
                         {[
-                            { name: "Главная", link: "/" },
+                            { name: "Главная", link: "/glavny" },
                             { name: "Проекты", link: "/projects" },
                             { name: "Архитекторы", link: "/architects" },
                             { name: "Рабочие процессы", link: "/process" },
